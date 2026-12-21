@@ -1,0 +1,10 @@
+# SolidWorks temp and lock files
+~$*
+*.SLDBAK
+*.swbak
+# Native SolidWorks files are large; share STEP/PDF instead (remove these lines to include them)
+*.SLDPRT
+*.SLDASM
+*.SLDDRW
+.DS_Store
+Thumbs.db
